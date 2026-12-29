@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Onde está a Polarização Política no Brasil? — Danilo Medeiros</title>
+  <meta name="description" content="Danilo Medeiros, “Onde está a Polarização Política no Brasil?”, Cadernos Adenauer 23(1), 2022, pp. 32–55.">
+  <link rel="canonical" href="https://dbmedeiros.github.io/papers/medeiros-2022-polarizacao.html">
+  <meta name="citation_title" content="Onde está a Polarização Política no Brasil?">
+  <meta name="citation_author" content="Medeiros, Danilo">
+  <meta name="citation_publication_date" content="2022/05">
+  <meta name="citation_journal_title" content="Cadernos Adenauer">
+  <meta name="citation_volume" content="23">
+  <meta name="citation_issue" content="1">
+  <meta name="citation_firstpage" content="32">
+  <meta name="citation_lastpage" content="55">
+  <meta name="citation_issn" content="1519-0951">
+  <meta name="citation_publisher" content="Fundação Konrad Adenauer">
+  <meta name="citation_language" content="pt">
+  <meta name="citation_abstract_html_url" content="https://dbmedeiros.github.io/papers/medeiros-2022-polarizacao.html">
+  <meta name="citation_pdf_url" content="https://dbmedeiros.github.io/papers/medeiros-2022-polarizacao.pdf">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy:   #0d1b2a;
+      --navy2:  #1a2e42;
+      --blue:   #185FA5;
+      --blue-l: #d6e8f7;
+      --sand:   #f5f0e8;
+      --sand2:  #ede7da;
+      --ink:    #1c1c1c;
+      --muted:  #5a5a5a;
+      --faint:  #9a9a9a;
+      --rule:   #e0d9cf;
+      --serif:  'Lora', Georgia, serif;
+      --sans:   'DM Sans', system-ui, sans-serif;
+      --radius: 10px;
+      --max:    820px;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--sans);
+      background: var(--sand);
+      color: var(--ink);
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── NAV ── */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(245, 240, 232, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--rule);
+    }
+
+    nav {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 28px;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .nav-logo {
+      font-family: var(--serif);
+      font-size: 17px;
+      font-weight: 600;
+      color: var(--ink);
+      text-decoration: none;
+      letter-spacing: -0.01em;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 13.5px;
+      font-weight: 400;
+      color: var(--muted);
+      text-decoration: none;
+      letter-spacing: 0.02em;
+      transition: color 0.15s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active { color: var(--ink); }
+
+    /* ── PAGE HEADER ── */
+    .page-header {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 60px 28px 40px;
+      animation: fadeUp 0.5s ease both;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(14px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .page-header h1 {
+      font-family: var(--serif);
+      font-size: 34px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin-bottom: 10px;
+    }
+
+    .page-header p {
+      font-size: 15px;
+      color: var(--muted);
+      max-width: 480px;
+      line-height: 1.65;
+    }
+
+    /* ── MAIN ── */
+    main {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 28px 80px;
+    }
+
+    /* ── SECTION ── */
+    .section {
+      margin-bottom: 52px;
+      animation: fadeUp 0.5s ease both;
+    }
+
+    .section:nth-child(1) { animation-delay: 0.05s; }
+    .section:nth-child(2) { animation-delay: 0.10s; }
+    .section:nth-child(3) { animation-delay: 0.15s; }
+    .section:nth-child(4) { animation-delay: 0.20s; }
+
+    .section-label {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      color: var(--blue);
+      margin-bottom: 20px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    /* ── PUB ITEMS ── */
+    .pub-list { display: flex; flex-direction: column; }
+
+    .pub-item {
+      display: grid;
+      grid-template-columns: 52px 1fr;
+      gap: 20px;
+      padding: 24px 0;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .pub-item:last-child { border-bottom: none; }
+
+    .pub-year {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--faint);
+      padding-top: 3px;
+      letter-spacing: 0.04em;
+    }
+
+    .pub-tag {
+      display: inline-block;
+      font-size: 10.5px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--blue);
+      background: var(--blue-l);
+      padding: 2px 8px;
+      border-radius: 4px;
+      margin-bottom: 8px;
+    }
+
+    .pub-tag.book        { color: #6B4226; background: #f5e6d5; }
+    .pub-tag.forthcoming { color: #6B4226; background: #f5e6d5; font-style: italic; }
+    .pub-tag.wp          { color: #5a3e8a; background: #ede8f7; }
+
+    .pub-title {
+      font-family: var(--serif);
+      font-size: 15.5px;
+      font-weight: 500;
+      color: var(--ink);
+      line-height: 1.45;
+      margin-bottom: 3px;
+    }
+
+    .pub-title-translation {
+      font-family: var(--serif);
+      font-size: 13px;
+      font-style: italic;
+      color: var(--faint);
+      margin-bottom: 5px;
+      line-height: 1.4;
+    }
+
+    .pub-venue {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 10px;
+      line-height: 1.5;
+    }
+
+    .pub-conferences {
+      font-size: 12px;
+      color: var(--faint);
+      line-height: 1.7;
+      margin-bottom: 10px;
+      font-style: italic;
+    }
+
+    .pub-links {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .pub-link {
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--blue);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      transition: opacity 0.15s;
+    }
+
+    .pub-link:hover { opacity: 0.7; }
+    .pub-link::before { content: '↗'; font-size: 11px; }
+
+    /* ── ABSTRACT TOGGLE ── */
+    .abstract-btn {
+      background: none;
+      border: 1px solid var(--rule);
+      border-radius: 5px;
+      font-family: var(--sans);
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--muted);
+      padding: 3px 10px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      transition: border-color 0.15s, color 0.15s;
+      line-height: 1.6;
+    }
+
+    .abstract-btn:hover { border-color: var(--blue); color: var(--blue); }
+
+    .abstract-btn .chevron {
+      font-size: 9px;
+      transition: transform 0.2s;
+      display: inline-block;
+    }
+
+    .abstract-btn[aria-expanded="true"] .chevron { transform: rotate(180deg); }
+
+    .abstract-box {
+      display: none;
+      margin-top: 14px;
+      padding: 16px 18px;
+      background: var(--sand2);
+      border-left: 3px solid var(--blue);
+      border-radius: 0 6px 6px 0;
+    }
+
+    .abstract-box.open { display: block; }
+
+    .abstract-box p {
+      font-size: 13.5px;
+      color: var(--ink);
+      line-height: 1.75;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      border-top: 1px solid var(--rule);
+      padding: 28px 28px;
+      max-width: var(--max);
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .footer-email {
+      color: var(--muted);
+      display: inline-flex;
+      align-items: center;
+      transition: color 0.15s;
+    }
+
+    .footer-email:hover { color: var(--blue); }
+    .footer-email svg { display: block; }
+
+    .footer-left { font-size: 13px; color: var(--faint); }
+
+    .footer-links { display: flex; gap: 20px; }
+
+    .footer-links a {
+      font-size: 13px;
+      color: var(--muted);
+      text-decoration: none;
+      transition: color 0.15s;
+    }
+
+    .footer-links a:hover { color: var(--ink); }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 640px) {
+      .page-header { padding: 40px 20px 28px; }
+      .page-header h1 { font-size: 26px; }
+      main { padding: 0 20px 60px; }
+      .pub-item { grid-template-columns: 1fr; gap: 6px; }
+      .pub-year { padding-top: 0; }
+      nav { padding: 0 20px; }
+      .nav-links { gap: 18px; }
+      footer { flex-direction: column; align-items: flex-start; padding: 24px 20px; }
+    }
+  </style>
+  <style>
+    .paper h2 { font-family: var(--serif); font-size: 18px; margin: 28px 0 8px; }
+    .paper .pub-links { margin-top: 20px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a class="nav-logo" href="../index.html">Danilo B. Medeiros</a>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../publications.html" class="active">Publications</a></li>
+        <li><a href="../cv.pdf" target="_blank">CV</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="page-header">
+    <h1>Onde está a Polarização Política no Brasil?</h1>
+    <p>Danilo Medeiros</p>
+  </div>
+
+  <main>
+    <article class="paper">
+      <p><em>Cadernos Adenauer</em>, 23(1), 2022, pp. 32–55. Rio de Janeiro: Fundação Konrad Adenauer. ISSN 1519-0951.</p>
+      <div class="pub-links">
+        <a class="pub-link" href="medeiros-2022-polarizacao.pdf">PDF</a>
+        <a class="pub-link" href="https://www.kas.de/documents/265553/265602/KA+Cad+2022.1+-+cap%C3%ADtulo+2+vf.pdf/d8e32c39-db5a-9695-b931-c362e92686d7?t=1652375381805" target="_blank">Publisher's version (KAS)</a>
+      </div>
+      <h2>Resumo</h2>
+      <p>A política brasileira contemporânea é frequentemente definida por acadêmicos, jornalistas, comentaristas e público geral como “polarizada”. A associação com algum tipo de crise e disfuncionalidade é clara e também está presente na descrição de outras democracias. Mas do que exatamente se trata a polarização política? Está acontecendo apenas com o eleitorado ou também com partidos e parlamentares? Como esse fenômeno se desenvolveu no Brasil e em outros países? Este ensaio visa justamente oferecer respostas a essas perguntas e contribuir para a discussão sobre a interação entre as preferências e os interesses de representantes e representados. Para tanto, traço um panorama da literatura e trago dados do caso brasileiro. Por fim, discorro sobre os possíveis impactos da polarização para as eleições de 2022 e o futuro da democracia.</p>
+      <h2>Abstract</h2>
+      <p lang="en">Contemporary Brazilian politics is often defined by academics, journalists, commentators and the general public as “polarized”. The association with some kind of crisis and dysfunctionality is clear and is also present in the description of other democracies. But what exactly is political polarization about? Is it happening only with the electorate or also with parties and parliamentarians? How did this phenomenon develop in Brazil and in other countries? This essay aims precisely to offer answers to these questions and contribute to the discussion about the interaction between the preferences and interests of representatives and those represented. To this end, I outline an overview of the literature and present data from the Brazilian case. Finally, I discuss the possible impacts of polarization for the 2022 elections and the future of democracy.</p>
+    </article>
+  </main>
+
+  <footer>
+    <span class="footer-left"><a class="footer-email" href="mailto:danilomedeiros@ufmg.br" title="danilomedeiros@ufmg.br"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 7 10-7"/></svg></a> &nbsp;·&nbsp; Belo Horizonte-MG, Brazil</span>
+    <div class="footer-links">
+      <a href="https://scholar.google.com/citations?user=SErgSUYAAAAJ&hl=pt-BR" target="_blank">Google Scholar</a>
+      <a href="http://lattes.cnpq.br/6600809862208281" target="_blank">Lattes</a>
+      <a href="https://orcid.org/0000-0003-1642-5444" target="_blank">ORCID</a>
+      <a href="https://github.com/dbmedeiros" target="_blank">GitHub</a>
+    </div>
+  </footer>
+
+</body>
+</html>
